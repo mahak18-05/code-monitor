@@ -1,0 +1,36 @@
+# Code Monitor
+
+A developer tool for monitoring long-running processes and notifying
+users when their jobs complete, fail, or become unresponsive.
+
+## Problem
+
+Developers often leave long-running programs such as machine-learning
+training, simulations, and data-processing jobs running unattended.
+
+If the program crashes after several hours, the developer may not
+discover the failure until much later.
+
+## Goal
+
+Code Monitor will monitor long-running processes and notify the user
+when a job:
+
+- Starts
+- Completes successfully
+- Fails
+- Is terminated
+- Becomes unresponsive
+
+## Architecture
+
+The project will eventually consist of:
+
+1. A monitoring agent running on the user's computer.
+2. A backend server receiving job events.
+3. A database storing job information.
+4. A notification system alerting the user.
+
+## Current Status
+
+Phase 0 — Project setup.
